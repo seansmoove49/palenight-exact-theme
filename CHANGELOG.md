@@ -2,7 +2,7 @@
 
 ## 1.0.1
 
-- Add the original Material Theme logo as the extension icon.
+- Add an extension icon.
 
 ## 1.0.0
 
